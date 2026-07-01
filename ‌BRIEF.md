@@ -235,3 +235,6 @@ supplement_logs (
 - تایپ‌های دیتابیس را با `supabase gen types typescript` تولید و در پروژه استفاده کن تا با schema همگام بماند
 - فرم‌ها را با `react-hook-form` + `zod` validate کن
 - کامپوننت‌های UI را بر اساس توکن‌های Geist (فونت، رنگ، radius، spacing) بساز؛ به `pages/`/`app/` ظاهر تمیز و نئوترال Vercel-style بده (دیزاین‌های خاکستری تیره/روشن، تایپوگرافی قوی، بدون رنگ‌های اشباع‌شده)
+
+
+git hub repo : https://github.com/Behrad-Mahdavi/Dezh.git
